@@ -13,7 +13,7 @@ A console-based number guessing game developed as a Computer Organization and As
 
 ## How to run
 
-1. Open `GuessTheNumber_LabStyle.asm` in EMU8086.
+1. Open `GuessTheNumber.asm` in EMU8086.
 2. Compile and emulate the program.
 3. Run the program, choose Start Game, select a difficulty, and enter guesses.
 
